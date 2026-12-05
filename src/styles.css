@@ -473,6 +473,18 @@ td a {
   }
 }
 
+@media (max-width: 639px) {
+  table {
+    min-width: 0;
+    font-size: 0.84rem;
+  }
+  th,
+  td {
+    padding: 10px 8px;
+    overflow-wrap: anywhere;
+  }
+}
+
 .facts dt {
   font-size: 0.9rem;
   font-weight: 600;

@@ -12,14 +12,14 @@ export const SITE = {
   websiteId: 'https://xlabcompany.github.io/#website',
   githubOrg: 'https://github.com/XLABCOMPANY',
   indexNowKey: '005e59f30ab51e028855f893bc4f5eb2',
-  lastUpdated: '2026-12-05',
+  lastUpdated: '2026-12-06',
   taxId: '0319196371',
   registryUrl: 'https://masothue.com/0319196371-cong-ty-tnhh-giai-phap-va-cong-nghe-xlab',
   email: 'contact@xlabcompany.com',
   subSitemaps: [
-    { loc: 'https://xlabcompany.github.io/sitemap-hub.xml', lastmod: '2026-12-05' },
+    { loc: 'https://xlabcompany.github.io/sitemap-hub.xml', lastmod: '2026-12-06' },
     { loc: 'https://xlabcompany.github.io/duoclone/sitemap.xml', lastmod: '2026-11-27' },
-    { loc: 'https://xlabcompany.github.io/robindocs/sitemap.xml', lastmod: '2026-12-05' },
+    { loc: 'https://xlabcompany.github.io/robindocs/sitemap.xml', lastmod: '2026-12-06' },
   ],
 };
 
@@ -97,11 +97,12 @@ export const LOCALES = {
         icon: 'robindocs-icon.svg',
         stack: 'pdfcore (C++20 / WebAssembly) · Android 7.0+ · 10 languages',
         summary:
-          'PDF viewer, editor, and 44-tool web suite (39 client-side browser tools plus 5 isolated RAM-only Office-to-PDF converters) paired with a 16-tool native Android app. Its developer portal documents the pdfcore architecture, incremental digital signature preservation, and permissive open-source licenses.',
+          'PDF viewer, editor, and 62-tool web suite (55 client-side browser and Chrome on-device AI tools plus 7 isolated RAM-only Office-to-PDF converters covering DOCX, XLSX, PPTX, ODT, RTF, ODS, and ODP; 63 live pages with the converter hub) paired with a 16-tool native Android app. Its developer portal documents the pdfcore architecture, incremental digital signature preservation, and permissive open-source licenses.',
         playId: 'robindocs',
         playLabel: 'Get Robindocs PDF Editor on Google Play',
         links: [
-          { label: 'Web suite', anchor: 'Robindocs 44-tool PDF web suite', href: 'https://robindocs.com/' },
+          { label: 'Web suite', anchor: 'Robindocs 62-tool PDF web suite', href: 'https://robindocs.com/' },
+          { label: 'PDF to PPTX', anchor: 'Convert PDF slides to PowerPoint PPTX', href: 'https://robindocs.com/pdf-to-ppt' },
           {
             label: 'Developer docs',
             anchor: 'Robindocs pdfcore architecture and license docs',
@@ -170,7 +171,7 @@ export const LOCALES = {
     reposHeading: 'Public repositories on GitHub',
     reposIntro:
       'Application binaries and cloud infrastructure remain proprietary. Only the static documentation portals and XCloudPhone renter agent skills are published under github.com/XLABCOMPANY.',
-    repoTableCaption: 'Public XLAB repositories · 5 December 2026',
+    repoTableCaption: 'Public XLAB repositories · 6 December 2026',
     repoHeaders: ['Repository', 'Role', 'Languages & stack', 'Live endpoint'],
     repoRows: [
       {
@@ -288,7 +289,7 @@ export const LOCALES = {
         icon: 'robindocs-icon.svg',
         stack: 'pdfcore (C++20 / WebAssembly) · Android 7.0+ · 10 ngôn ngữ',
         summary:
-          'Trình đọc, chỉnh sửa và bộ 44 công cụ PDF trên web (39 công cụ chạy trực tiếp trên trình duyệt cùng 5 công cụ chuyển Office sang PDF trong RAM cô lập) đi kèm ứng dụng Android 16 công cụ ngoại tuyến. Trang kỹ thuật ghi rõ sơ đồ engine pdfcore, cơ chế lưu bổ sung giữ chữ ký số và danh mục giấy phép mã nguồn mở.',
+          'Trình đọc, chỉnh sửa và bộ 62 công cụ PDF trên web (55 công cụ chạy trực tiếp trên trình duyệt và AI cục bộ Chrome 138+ cùng 7 công cụ chuyển Office sang PDF trong RAM cô lập hỗ trợ DOCX, XLSX, PPTX, ODT, RTF, ODS, ODP; 63 trang gồm hub chuyển đổi) đi kèm ứng dụng Android 16 công cụ ngoại tuyến. Trang kỹ thuật ghi rõ sơ đồ engine pdfcore, cơ chế lưu bổ sung giữ chữ ký số và danh mục giấy phép mã nguồn mở.',
         playId: 'robindocs',
         playLabel: 'Tải Robindocs PDF Editor từ Google Play',
         links: [
@@ -298,13 +299,18 @@ export const LOCALES = {
             href: 'https://robindocs.com/vi',
           },
           {
+            label: 'PDF sang PPTX',
+            anchor: 'Đổi tài liệu PDF sang slide PowerPoint',
+            href: 'https://robindocs.com/vi/chuyen-pdf-sang-ppt',
+          },
+          {
             label: 'Tài liệu kỹ thuật',
             anchor: 'Tài liệu kiến trúc pdfcore và giấy phép nguồn mở',
             href: 'https://xlabcompany.github.io/robindocs/vi/',
           },
           {
             label: 'Hướng dẫn dùng',
-            anchor: 'Sổ tay hướng dẫn 44 công cụ Robindocs',
+            anchor: 'Sổ tay hướng dẫn 62 công cụ Robindocs',
             href: 'https://robindocs.pages.dev/vi/',
           },
         ],
@@ -373,7 +379,7 @@ export const LOCALES = {
     reposHeading: 'Kho mã công khai trên GitHub',
     reposIntro:
       'Mã nguồn ứng dụng và hạ tầng máy chủ của XLAB không phát hành công khai. Tổ chức github.com/XLABCOMPANY công bố các cổng tài liệu kỹ thuật và bộ kỹ năng tự động hóa XCPAutoFlowSkill cho người dùng XCloudPhone.',
-    repoTableCaption: 'Kho mã công khai XLAB · 05/12/2026',
+    repoTableCaption: 'Kho mã công khai XLAB · 06/12/2026',
     repoHeaders: ['Kho mã', 'Vai trò', 'Công nghệ', 'Địa chỉ chạy thật'],
     repoRows: [
       {
