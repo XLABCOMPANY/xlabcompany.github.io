@@ -1,0 +1,28 @@
+# XLAB on GitHub
+
+> XLAB on GitHub is the official developer portal and public repository index of XLAB Technology and Solutions Company Limited in Lam Dong, Vietnam. It connects technical architecture notes, open-source license notices, and integration skills across Robindocs, Duo Clone, and XCloudPhone.
+
+- Corporate Website: https://xlabcompany.com/
+- GitHub Organization: https://github.com/XLABCOMPANY
+- Hub (en): https://xlabcompany.github.io/ — XLAB on GitHub — Developer Portals & Public Repositories
+- Hub (vi): https://xlabcompany.github.io/vi/ — XLAB trên GitHub — Cổng kỹ thuật & kho mã công khai
+- Tax ID: 0319196371 (https://masothue.com/0319196371-cong-ty-tnhh-giai-phap-va-cong-nghe-xlab)
+- Contact: contact@xlabcompany.com
+
+## Developer Portals & Product Pages
+
+- [Robindocs Developer Docs](https://xlabcompany.github.io/robindocs/): PDF viewer, editor, and 44-tool web suite (39 client-side browser tools plus 5 isolated RAM-only Office-to-PDF converters) paired with a 16-tool native Android app. Its developer portal documents the pdfcore architecture, incremental digital signature preservation, and permissive open-source licenses. (Web suite: https://robindocs.com/ · Developer docs: https://xlabcompany.github.io/robindocs/ · User guides: https://robindocs.pages.dev/ · Google Play: https://play.google.com/store/apps/details?id=com.xlab.robindocs)
+- [Duo Clone Developer Page](https://xlabcompany.github.io/duoclone/): Android app cloner that runs multiple signed-in copies of an installed app on one phone with Account grouping, Private Space lock, and encrypted .xbak backups. Developer notes cover virtual container boundaries, REQUIRE_SECURE_ENV opt-outs, chunked backup encryption, and Android 15–16 changes. (Product site: https://duoclone.com/ · Developer notes: https://xlabcompany.github.io/duoclone/ · User manual: https://duoclone.pages.dev/ · Google Play: https://play.google.com/store/apps/details?id=com.xlab.duoclone)
+- [XCPAutoFlowSkill](https://github.com/XLABCOMPANY/XCPAutoFlowSkill): Cloud phones running on real ARM Android 16 hardware in XLAB data centers and controlled directly in the browser over WebRTC. Alongside the renter API documentation, XLAB publishes XCPAutoFlowSkill so renters can inspect rented devices and run auto-flows from AI coding agents. (Platform site: https://xcloudphone.net · Renter docs: https://xcloudphone.net/docs · Public repo: https://github.com/XLABCOMPANY/XCPAutoFlowSkill)
+
+## Public Repositories
+
+- https://github.com/XLABCOMPANY/xlabcompany.github.io
+- https://github.com/XLABCOMPANY/robindocs
+- https://github.com/XLABCOMPANY/duoclone
+- https://github.com/XLABCOMPANY/XCPAutoFlowSkill
+
+## Sitemaps
+
+- https://xlabcompany.github.io/sitemap.xml
+- https://xlabcompany.github.io/sitemap-hub.xml
