@@ -97,12 +97,13 @@ export const LOCALES = {
         icon: 'robindocs-icon.svg',
         stack: 'pdfcore (C++20 / WebAssembly) · Android 7.0+ · 10 languages',
         summary:
-          'PDF viewer, editor, and 62-tool web suite (55 client-side browser and Chrome on-device AI tools plus 7 isolated RAM-only Office-to-PDF converters covering DOCX, XLSX, PPTX, ODT, RTF, ODS, and ODP; 63 live pages with the converter hub) paired with a 16-tool native Android app. Its developer portal documents the pdfcore architecture, incremental digital signature preservation, and permissive open-source licenses.',
+          'PDF viewer, editor, and 65-tool web suite (58 client-side browser and Chrome on-device AI tools plus 7 isolated RAM-only Office-to-PDF converters covering DOCX, XLSX, PPTX, ODT, RTF, ODS, and ODP; 66 live pages with the converter hub) paired with a 16-tool native Android app. Its developer portal documents the pdfcore architecture, in-browser PDF/A-2b/3b archival conversion (fynepdf-pdfa with lazy substitute fonts and strict conformance gating), incremental digital signature preservation, and permissive open-source licenses.',
         playId: 'robindocs',
         playLabel: 'Get Robindocs PDF Editor on Google Play',
         links: [
-          { label: 'Web suite', anchor: 'Robindocs 62-tool PDF web suite', href: 'https://robindocs.com/' },
+          { label: 'Web suite', anchor: 'Robindocs 65-tool PDF web suite', href: 'https://robindocs.com/' },
           { label: 'PDF to PPTX', anchor: 'Convert PDF slides to PowerPoint PPTX', href: 'https://robindocs.com/pdf-to-ppt' },
+          { label: 'PDF to PDF/A', anchor: 'Validate and convert PDF to PDF/A-2b in browser', href: 'https://robindocs.com/pdf-to-pdfa' },
           {
             label: 'Developer docs',
             anchor: 'Robindocs pdfcore architecture and license docs',
@@ -289,7 +290,7 @@ export const LOCALES = {
         icon: 'robindocs-icon.svg',
         stack: 'pdfcore (C++20 / WebAssembly) · Android 7.0+ · 10 ngôn ngữ',
         summary:
-          'Trình đọc, chỉnh sửa và bộ 62 công cụ PDF trên web (55 công cụ chạy trực tiếp trên trình duyệt và AI cục bộ Chrome 138+ cùng 7 công cụ chuyển Office sang PDF trong RAM cô lập hỗ trợ DOCX, XLSX, PPTX, ODT, RTF, ODS, ODP; 63 trang gồm hub chuyển đổi) đi kèm ứng dụng Android 16 công cụ ngoại tuyến. Trang kỹ thuật ghi rõ sơ đồ engine pdfcore, cơ chế lưu bổ sung giữ chữ ký số và danh mục giấy phép mã nguồn mở.',
+          'Trình đọc, chỉnh sửa và bộ 65 công cụ PDF trên web (58 công cụ chạy trực tiếp trên trình duyệt và AI cục bộ Chrome 138+ cùng 7 công cụ chuyển Office sang PDF trong RAM cô lập hỗ trợ DOCX, XLSX, PPTX, ODT, RTF, ODS, ODP; 66 trang gồm hub chuyển đổi) đi kèm ứng dụng Android 16 công cụ ngoại tuyến. Trang kỹ thuật ghi rõ sơ đồ engine pdfcore, chuyển đổi lưu trữ PDF/A-2b/3b trên trình duyệt (fynepdf-pdfa nạp lười bộ phông thay thế và chặn xuất khi không đạt chuẩn), cơ chế lưu bổ sung giữ chữ ký số và danh mục giấy phép mã nguồn mở.',
         playId: 'robindocs',
         playLabel: 'Tải Robindocs PDF Editor từ Google Play',
         links: [
@@ -304,13 +305,18 @@ export const LOCALES = {
             href: 'https://robindocs.com/vi/chuyen-pdf-sang-ppt',
           },
           {
+            label: 'PDF sang PDF/A',
+            anchor: 'Chuyển PDF sang chuẩn lưu trữ PDF/A-2b và 3b trên trình duyệt',
+            href: 'https://robindocs.com/vi/chuyen-pdf-sang-pdfa',
+          },
+          {
             label: 'Tài liệu kỹ thuật',
             anchor: 'Tài liệu kiến trúc pdfcore và giấy phép nguồn mở',
             href: 'https://xlabcompany.github.io/robindocs/vi/',
           },
           {
             label: 'Hướng dẫn dùng',
-            anchor: 'Sổ tay hướng dẫn 62 công cụ Robindocs',
+            anchor: 'Sổ tay hướng dẫn 65 công cụ Robindocs',
             href: 'https://robindocs.pages.dev/vi/',
           },
         ],
